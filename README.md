@@ -2,6 +2,6 @@
 solve for fun!
 
 # websites:
-- [leetcode.com](www.leetcode.com)
-- [codeforces.com](www.codeforces.com)
-- [quera.ir](www.quera.ir)
+- [Leetcode.com](https://www.leetcode.com)
+- [codeforces.com](https://www.codeforces.com)
+- [quera.ir](https://www.quera.ir)
